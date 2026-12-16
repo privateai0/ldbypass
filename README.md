@@ -110,6 +110,9 @@ Read full details in [PARTNERS.md](./PARTNERS.md) or activate your link now at *
 | Partner portal | [https://ldbypass.com/partners](https://ldbypass.com/partners) |
 | SMOWL bypass | [https://ldbypass.com/smowl](https://ldbypass.com/smowl) |
 | SourceForge compatibility kit | [sourceforge.net/projects/lockdown-browser-bypass](https://sourceforge.net/projects/lockdown-browser-bypass/) |
+| Read the Docs guide | [lockdown-browser.readthedocs.io](https://lockdown-browser.readthedocs.io/en/latest/) |
+| GitHub Pages docs | [privateai0.github.io/ldbypass](https://privateai0.github.io/ldbypass/) |
+| GitLab mirror & topics | [gitlab.com/Shoptimizev0/lockdown-browser-bypass](https://gitlab.com/Shoptimizev0/lockdown-browser-bypass) |
 | Changelog | [CHANGELOG.md](./CHANGELOG.md) |
 | Support | `support@ldbypass.com` |
 
