@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LDBypass — LockDown Browser 2.1.6.2 Compatibility &amp; Native AI Overlay (macOS &amp; Windows)</title>
+  <meta name="description" content="Hardware-verified compatibility docs and native desktop AI overlay for Respondus LockDown Browser 2.1.6.2 on macOS 14+ (3.0.4 Universal notarized) and Windows 10/11 (3.0.12). 24-hour free trial, no credit card required.">
+  <link rel="canonical" href="https://privateai0.github.io/ldbypass/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LDBypass",
+    "url": "https://ldbypass.com/",
+    "downloadUrl": "https://ldbypass.com/download",
+    "softwareVersion": "macOS 3.0.4 / Windows 3.0.12",
+    "operatingSystem": "macOS 14+ (Apple Silicon & Intel), Windows 10/11 (x64)",
+    "applicationCategory": "EducationalApplication",
+    "description": "Capture-excluded native AI overlay verified with Respondus LockDown Browser 2.1.6.2 on macOS 14+ and Windows 10/11. Includes 24-hour free trial.",
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "USD",
+      "lowPrice": "0",
+      "highPrice": "199",
+      "offerCount": 5
+    },
+    "sameAs": [
+      "https://ldbypass.com/",
+      "https://github.com/privateai0/ldbypass",
+      "https://github.com/privateai0/ldbypass-releases",
+      "https://sourceforge.net/projects/lockdown-browser-bypass/",
+      "https://youtu.be/EihXzG7CFAY"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-2: #1c2128;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #3fb950;
+      --accent-dim: rgba(63, 185, 80, 0.14);
+      --accent-border: rgba(63, 185, 80, 0.4);
+      --link: #58a6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 48px 24px 80px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px; padding-bottom: 32px; border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+    .brand { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); display: inline-block; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 4px; }
+    nav a:hover { color: var(--text); }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent-dim); border: 1px solid var(--accent-border);
+      color: var(--accent); font-size: 13px; font-weight: 600;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.12; margin-bottom: 16px; }
+    .lead { font-size: 18px; color: var(--muted); max-width: 720px; margin-bottom: 28px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 48px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
+      padding: 12px 20px; border-radius: 10px; font-size: 15px; font-weight: 600;
+      text-decoration: none; transition: opacity 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: #051608; }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .btn:hover { opacity: 0.9; }
+    h2 { font-size: 24px; font-weight: 700; letter-spacing: -0.015em; margin: 44px 0 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px;
+    }
+    .card.highlight { border-color: var(--accent-border); }
+    .card h3 { font-size: 18px; font-weight: 700; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .tag { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: var(--accent-dim); color: var(--accent); }
+    .kv { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #21262d; font-size: 14.5px; }
+    .kv:last-child { border-bottom: none; }
+    .kv span:first-child { color: var(--muted); }
+    .kv span:last-child { font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+    code {
+      font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 13px;
+      background: var(--bg); border: 1px solid var(--border); padding: 2px 6px; border-radius: 6px;
+    }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; font-size: 15px; }
+    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid #21262d; font-variant-numeric: tabular-nums; }
+    th { background: var(--surface-2); color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+    tr:last-child td { border-bottom: none; }
+    .video-box {
+      position: relative; width: 100%; padding-bottom: 56.25%; border-radius: 14px;
+      overflow: hidden; border: 1px solid var(--border); background: #000;
+    }
+    .video-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .link-card {
+      display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; text-decoration: none; color: var(--text);
+    }
+    .link-card:hover { border-color: var(--accent-border); }
+    .link-card strong { display: block; font-size: 15px; margin-bottom: 4px; }
+    .link-card span { font-size: 13px; color: var(--muted); }
+    footer {
+      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 13.5px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--link); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://ldbypass.com"><span class="dot"></span>LDBypass Docs</a>
+      <nav>
+        <a href="https://ldbypass.com/download">Download</a>
+        <a href="https://ldbypass.com/download/windows">Windows</a>
+        <a href="https://ldbypass.com/smowl">SMOWL</a>
+        <a href="https://ldbypass.com/partners">30% Partners</a>
+        <a href="https://github.com/privateai0/ldbypass">GitHub</a>
+        <a href="https://sourceforge.net/projects/lockdown-browser-bypass/">SourceForge</a>
+      </nav>
+    </header>
+
+    <div class="pill"><span class="dot"></span>Verified December 16, 2026 · LockDown Browser 2.1.6.2</div>
+    <h1>Native AI Overlay for macOS &amp; Windows</h1>
+    <p class="lead">
+      Hardware-verified documentation and native desktop builds for <strong>Respondus LockDown Browser 2.1.6.2</strong>,
+      <strong>SMOWL</strong>, and <strong>Safe Exam Browser</strong>. No virtual machines, no browser extensions, and a
+      <strong>24-hour free trial</strong> with no credit card required.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://ldbypass.com/download">Start 24-Hour Free Trial</a>
+      <a class="btn btn-secondary" href="https://ldbypass.com/download/windows">Windows 3.0.12 Setup</a>
+      <a class="btn btn-secondary" href="https://sourceforge.net/projects/lockdown-browser-bypass/">Download MIT Checker (SourceForge)</a>
+    </div>
+
+    <h2>Current verified builds</h2>
+    <div class="grid">
+      <div class="card highlight">
+        <h3>macOS Universal <span class="tag">v3.0.4</span></h3>
+        <div class="kv"><span>Architectures</span><span>Apple Silicon (M1–M4) &amp; Intel</span></div>
+        <div class="kv"><span>OS requirement</span><span>macOS 14 Sonoma or newer</span></div>
+        <div class="kv"><span>Distribution</span><span>Apple Developer ID Signed &amp; Notarized</span></div>
+        <div class="kv"><span>Toggle shortcut</span><span><code>⌃⌘L</code> (Control + Cmd + L)</span></div>
+        <div class="kv"><span>Hide / Quit</span><span><code>Esc</code> / <code>⌃⌘Q</code></span></div>
+      </div>
+      <div class="card">
+        <h3>Windows x64 <span class="tag">v3.0.12</span></h3>
+        <div class="kv"><span>OS requirement</span><span>Windows 10 21H2+ &amp; Windows 11</span></div>
+        <div class="kv"><span>Installer</span><span>Per-user <code>.exe</code> (no VM / BIOS)</span></div>
+        <div class="kv"><span>Network &amp; UI</span><span>Auto system proxy + Edge WebView2</span></div>
+        <div class="kv"><span>Toggle shortcut</span><span><code>Ctrl+Alt+L</code> / <code>Ctrl+Shift+B</code></span></div>
+        <div class="kv"><span>Hide / Quit</span><span><code>Esc</code> / <code>Ctrl+Alt+Q</code></span></div>
+      </div>
+    </div>
+
+    <h2>Live demo walkthrough</h2>
+    <div class="video-box">
+      <iframe src="https://www.youtube.com/embed/EihXzG7CFAY" title="LDBypass Demo Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    </div>
+
+    <h2>Pricing (one-time passes, zero subscriptions)</h2>
+    <table>
+      <thead>
+        <tr><th>Pass</th><th>Duration</th><th>Price</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Free Trial</strong></td><td>24 hours</td><td><strong>$0</strong></td><td>Activates on first device link, no card required</td></tr>
+        <tr><td><strong>1-Day Pass</strong></td><td>24 hours</td><td><strong>$12</strong></td><td>Single exam coverage</td></tr>
+        <tr><td><strong>7-Day Pass</strong></td><td>168 hours</td><td><strong>$29</strong></td><td>Finals week (most popular)</td></tr>
+        <tr><td><strong>30-Day Pass</strong></td><td>720 hours</td><td><strong>$49</strong></td><td>Normally $89 ($40 off automatically at checkout)</td></tr>
+        <tr><td><strong>Lifetime</strong></td><td>Unlimited</td><td><strong>$199</strong></td><td>One-time payment, macOS + Windows via Quill Access</td></tr>
+      </tbody>
+    </table>
+
+    <h2>30% recurring reseller program (USDT / USDC)</h2>
+    <div class="card">
+      <p style="color:var(--muted); margin-bottom:16px;">
+        Earn <strong style="color:var(--text);">30% recurring commission for 12 months</strong> on every sale and renewal from your link at
+        <a href="https://ldbypass.com/partners" style="color:var(--link);">ldbypass.com/partners</a>. Buyers automatically receive
+        <strong style="color:var(--text);">10% off (<code>FRIEND10</code>)</strong>. Paid on the 5th of every month in <strong style="color:var(--text);">USDT or USDC</strong>
+        (TRC-20, Solana, Base, Polygon, ERC-20; $25 minimum, 14-day refund hold).
+      </p>
+      <div class="kv"><span>Net payout per 1-Day Pass ($10.80)</span><span>$3.24</span></div>
+      <div class="kv"><span>Net payout per 7-Day Pass ($26.10)</span><span>$7.83</span></div>
+      <div class="kv"><span>Net payout per 30-Day Pass ($44.10)</span><span>$13.23</span></div>
+      <div class="kv"><span>Net payout per Lifetime Pass ($179.10)</span><span>$53.73</span></div>
+    </div>
+
+    <h2>Official repositories &amp; diagnostic hubs</h2>
+    <div class="links-grid">
+      <a class="link-card" href="https://github.com/privateai0/ldbypass"><strong>GitHub Flagship Repo</strong><span>Overview, changelog, and reseller docs</span></a>
+      <a class="link-card" href="https://github.com/privateai0/ldbypass-releases"><strong>GitHub Releases</strong><span>Compatibility matrix, shortcuts, and FAQ</span></a>
+      <a class="link-card" href="https://sourceforge.net/projects/lockdown-browser-bypass/"><strong>SourceForge MIT Kit</strong><span>check_ldb.py utility + macOS/Win Wiki</span></a>
+      <a class="link-card" href="https://gist.github.com/privateai0/a7c69b8a0db60aebc8d201acb34d956d"><strong>GitHub Gist Checker</strong><span>Standalone Python 3 diagnostic script</span></a>
+      <a class="link-card" href="https://github.com/topics/respondus-lockdown-browser-bypass"><strong>GitHub Topic Hub</strong><span>#respondus-lockdown-browser-bypass</span></a>
+      <a class="link-card" href="https://ldbypass.com/smowl"><strong>SMOWL Guide</strong><span>Native overlay guide for SMOWL exams</span></a>
+    </div>
+
+    <footer>
+      <span>LDBypass · Verified with Respondus LockDown Browser 2.1.6.2 (December 16, 2026)</span>
+      <span><a href="https://ldbypass.com">ldbypass.com</a> · <a href="https://ldbypass.com/discord">Discord</a> · support@ldbypass.com</span>
+    </footer>
+  </div>
+</body>
+</html>

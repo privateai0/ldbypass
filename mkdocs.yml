@@ -1,0 +1,14 @@
+site_name: LockDown Browser 2.1.6.2 Compatibility & LDBypass Docs
+site_description: Hardware-tested setup, virtual machine diagnostics, and native AI overlay documentation for Respondus LockDown Browser 2.1.6.2 on macOS 14+ and Windows 10/11.
+site_url: https://lockdown-browser.readthedocs.io/
+repo_url: https://github.com/privateai0/ldbypass
+docs_dir: rtd-docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - macOS 2.1.6.2 Setup: macos.md
+  - Windows 10 & 11 Setup: windows.md
+  - Why Virtual Machines Fail: virtual-machines.md
+  - SMOWL Guide: smowl.md
+  - 30% Reseller Program: resellers.md
