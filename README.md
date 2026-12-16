@@ -109,6 +109,7 @@ Read full details in [PARTNERS.md](./PARTNERS.md) or activate your link now at *
 | Windows download | [https://ldbypass.com/download/windows](https://ldbypass.com/download/windows) |
 | Partner portal | [https://ldbypass.com/partners](https://ldbypass.com/partners) |
 | SMOWL bypass | [https://ldbypass.com/smowl](https://ldbypass.com/smowl) |
+| SourceForge compatibility kit | [sourceforge.net/projects/lockdown-browser-bypass](https://sourceforge.net/projects/lockdown-browser-bypass/) |
 | Changelog | [CHANGELOG.md](./CHANGELOG.md) |
 | Support | `support@ldbypass.com` |
 
