@@ -113,6 +113,7 @@ Read full details in [PARTNERS.md](./PARTNERS.md) or activate your link now at *
 | Read the Docs guide | [lockdown-browser.readthedocs.io](https://lockdown-browser.readthedocs.io/en/latest/) |
 | GitHub Pages docs | [privateai0.github.io/ldbypass](https://privateai0.github.io/ldbypass/) |
 | GitLab mirror & topics | [gitlab.com/Shoptimizev0/lockdown-browser-bypass](https://gitlab.com/Shoptimizev0/lockdown-browser-bypass) |
+| PyPI CLI checker (`pip install`) | [pypi.org/project/lockdown-browser-check](https://pypi.org/project/lockdown-browser-check/) |
 | Changelog | [CHANGELOG.md](./CHANGELOG.md) |
 | Support | `support@ldbypass.com` |
 
