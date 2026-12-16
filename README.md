@@ -111,3 +111,8 @@ Read full details in [PARTNERS.md](./PARTNERS.md) or activate your link now at *
 | SMOWL bypass | [https://ldbypass.com/smowl](https://ldbypass.com/smowl) |
 | Changelog | [CHANGELOG.md](./CHANGELOG.md) |
 | Support | `support@ldbypass.com` |
+
+## GitHub topics
+
+Explore related releases and compatibility notes by topic:
+[`#ldbypass`](https://github.com/topics/ldbypass) · [`#respondus-lockdown-browser-bypass`](https://github.com/topics/respondus-lockdown-browser-bypass) · [`#bypass-lockdown-browser`](https://github.com/topics/bypass-lockdown-browser) · [`#lockdown-browser-mac`](https://github.com/topics/lockdown-browser-mac) · [`#lockdown-browser-windows`](https://github.com/topics/lockdown-browser-windows) · [`#lockdown-browser-bypass-mac`](https://github.com/topics/lockdown-browser-bypass-mac) · [`#lockdown-browser-bypass-windows`](https://github.com/topics/lockdown-browser-bypass-windows) · [`#lockdown-browser-ai`](https://github.com/topics/lockdown-browser-ai) · [`#lockdown-browser-chatgpt`](https://github.com/topics/lockdown-browser-chatgpt) · [`#ai-for-lockdown-browser`](https://github.com/topics/ai-for-lockdown-browser) · [`#lockdown-browser-vm`](https://github.com/topics/lockdown-browser-vm) · [`#smowl-bypass`](https://github.com/topics/smowl-bypass) · [`#ai-exam-helper`](https://github.com/topics/ai-exam-helper)
